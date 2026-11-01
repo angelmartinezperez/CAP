@@ -1,0 +1,4 @@
+(roman2int2 "I")
+(roman2int2 "IV")
+(roman2int2 "MCDXIX")
+(roman2int2 "MMXXV")

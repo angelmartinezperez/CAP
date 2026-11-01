@@ -1,0 +1,4 @@
+((punt 2 0) :crt)
+((punt 2 2) :plr)
+((punt 2 2) :dst (punt 2 0))
+(mes-propera (punt 2 0) (list (punt 1 1) (punt 2 1) (punt 3 2)))
