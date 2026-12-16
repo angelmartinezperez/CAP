@@ -11,6 +11,7 @@
 	},
 	"remoteUser": "${localEnv:USER}",
 	"containerUser": "${localEnv:USER}",
+	"runArgs": ["--security-opt=label=disable"],
 	"features": {
 		"ghcr.io/devcontainers/features/git:1": {}
 	},
